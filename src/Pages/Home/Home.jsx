@@ -2,7 +2,7 @@ import "./Home.scss"
 const Home = () => {
   return (
     <div className='Home'>
-        <h1>Home</h1>
+        <h1>Behruz</h1>
         <img src="/images/free-nature-images.jpg" alt="" />
     </div>
   )
